@@ -1,0 +1,9 @@
+db.properties
+build/
+target/
+*.class
+
+.env
+*.log
+.idea/
+.vscode/

@@ -1,0 +1,3 @@
+url=jdbc:mysql://mysql-2773bfae-mysql-p1.g.aivencloud.com:12384/almacenitlafinal?sslMode=VERIFY_IDENTITY&trustCertificateKeyStoreUrl=file:truststore.p12&trustCertificateKeyStoreType=PKCS12&trustCertificateKeyStorePassword=changeit&connectTimeout=10000&socketTimeout=15000
+user=estudiantes
+password=REEMPLAZAR_CON_LA_CLAVE_DEL_PROFESOR
