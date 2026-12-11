@@ -1,4 +1,4 @@
-# StockFlow 4.0 | Final Edition
+# StockFlow  | Entrega Final
 
 **Sistema de gestión de almacén — Proyecto final ITLA**
 
